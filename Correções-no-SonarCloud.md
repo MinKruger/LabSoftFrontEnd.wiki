@@ -1,0 +1,7 @@
+O sonar cloud foi implementado no projeto para evitar que código de má qualidade possa ser repassado ao cliente. Com isso, foram implementadas várias regras para varrer o código em busca de bugs, vulnerabilidades, entre outros.
+
+O sonar foi implementado nas branchs principais juntamente de PRs para essas branchs e é possível visualizar o resultado na análise diretamente na PR.
+
+Em casos que ocorra alguma falha de segurança, ou bug, ou code smell que faça com que a análise retorne como false, é possível modificar diretamente no sonar esse retorno. O Sonar irá oferecer um link direto até o problema, basta clicar em alguma das opções que deseja corrigir. Uma vez na tela do sonar, se for uma análise incorreta ou se aquele problema não vá influenciar no trabalho, é possível deixar um comentário informando o motivo de não ser necessária aquela análise.
+
+Uma vez comentado, avise o dono do repositório que tenha adicionado a avaliação do sonar e informe sobre os erros que foram solucionados, caso não tenha feito nada em código (que já iria ativar um trigger para uma nova validação) e que aquele pedaço de código não vá influenciar em nada no projeto, passe o comentário para o dono que o mesmo irá marcar como Fixed ou Safe naquela avaliação, o que fará com que o sonar libere como resolvido o problema e o teste irá passar!
